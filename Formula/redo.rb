@@ -1,7 +1,7 @@
 class Redo < Formula
   desc "Small script that executes any program recursively in a directory tree"
   homepage "https://vbwx.github.io/redo/"
-  url "https://github.com/vbwx/redo.git", tag: "v2.7", revision: "c7b230454e52a81fb4c0b6e1ed38b6c3be91d89f"
+  url "https://github.com/vbwx/redo.git", tag: "v2.7.1", revision: "81dd1f5488b08db6ff879f4c62f8da4006ac938d"
   license "MIT"
   head "https://github.com/vbwx/redo.git", branch: "master"
 
